@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejército de Jesucristo - Registro</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div class="browser-bar">
+        <div class="browser-tabs"><div class="tab">Nueva pestaña</div></div>
+        <div class="browser-search">Buscar en Google o escribir una URL</div>
+    </div>
+
+    <div class="site-nav">
+        <a href="donaciones.html" class="back-btn">←</a>
+        <div class="audio-icon">🔊</div>
+    </div>
+
+    <div class="main-container">
+        <h1 class="page-title">Registro de Miembros</h1>
+
+        <div class="form-container">
+            <form action="#" method="POST" onsubmit="event.preventDefault(); alert('¡Datos ingresados con éxito al sistema!');">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" required placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" required placeholder="ejemplo@correo.com">
+                </div>
+                <div class="form-group">
+                    <label for="monto">Monto de Inscripción / Apoyo:</label>
+                    <input type="number" id="monto" placeholder="0.00">
+                </div>
+                <button type="submit" class="submit-btn">Enviar Datos de Registro</button>
+            </form>
+        </div>
+
+        <div class="next-page-container">
+            <a href="index.html" class="next-btn">Volver al Inicio</a>
+        </div>
+    </div>
+
+</body>
+</html>

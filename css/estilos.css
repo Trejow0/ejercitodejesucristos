@@ -1,0 +1,283 @@
+/* --- Estilos Globales --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #000000;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Simulación de Barra de Navegador (Mockup) --- */
+.browser-bar {
+    background-color: #f1f3f4;
+    padding: 10px 15px;
+    border-bottom: 1px solid #dfdfdf;
+}
+
+.browser-tabs {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.tab {
+    background-color: #ffffff;
+    padding: 6px 15px;
+    border-radius: 8px 8px 0 0;
+    font-size: 12px;
+    border: 1px solid #dfdfdf;
+    border-bottom: none;
+}
+
+.browser-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: 1px solid #ced4da;
+    font-size: 13px;
+    color: #5f6368;
+    width: 100%;
+    max-width: 800px;
+}
+
+/* --- Barra de Navegación del Sitio (Botón de Regreso / Audio) --- */
+.site-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #005a70;
+    color: white;
+    width: 60px;
+    height: 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.audio-icon {
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* --- Contenedor Principal --- */
+.main-container {
+    flex: 1;
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.page-title {
+    font-size: 3rem;
+    font-weight: normal;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+/* --- Botón Siguiente Página (Esquina Inferior Derecha) --- */
+.next-page-container {
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    text-align: right;
+    z-index: 100;
+}
+
+.next-btn {
+    display: inline-block;
+    border: 2px solid #000000;
+    padding: 15px 30px;
+    color: #000000;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #ffffff;
+    transition: background 0.3s;
+}
+
+.next-btn:hover {
+    background-color: #f0f0f0;
+}
+
+/* --- Vista 1: Inicio (Index) --- */
+.logo-central {
+    max-width: 450px;
+    width: 100%;
+    margin-top: 40px;
+}
+
+/* --- Vista 2: Streaming --- */
+.streaming-layout {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.video-wrapper {
+    border: 15px solid #5a009d; /* Marco Morado de la imagen */
+    border-radius: 15px;
+    overflow: hidden;
+    background-color: #000;
+    aspect-ratio: 16/9;
+}
+
+.video-wrapper iframe, .video-wrapper video {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.chat-container {
+    border-left: 1px solid #ccc;
+    padding-left: 20px;
+}
+
+.chat-box {
+    margin-top: 15px;
+    border: 1px solid #ddd;
+    height: 300px;
+    padding: 10px;
+    background: #fafafa;
+    overflow-y: auto;
+}
+
+/* --- Vista 3: Apuestas --- */
+.cards-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1100px;
+    margin-bottom: 40px;
+}
+
+.competitor-card {
+    text-align: center;
+    width: 250px;
+}
+
+.competitor-img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    background-color: #eaeaea;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+.bet-amount {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.bet-btn {
+    background: none;
+    border: none;
+    color: #0056b3;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.future-matches {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.future-matches h3 {
+    border-bottom: 1px dashed #000;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.match-line {
+    border-bottom: 1px dashed #000;
+    height: 30px;
+    margin-bottom: 10px;
+}
+
+/* --- Vista 4: Donaciones --- */
+.donations-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    width: 100%;
+    max-width: 1000px;
+    margin-top: 20px;
+}
+
+.support-section, .items-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.action-link {
+    color: #0056b3;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* --- Vista 5: Contacto / Formularios (Requisito extra para completar las 5 páginas) --- */
+.form-container {
+    width: 100%;
+    max-width: 500px;
+    background: #fdfdfd;
+    padding: 30px;
+    border: 1px solid #ccc;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.submit-btn {
+    background-color: #005a70;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
